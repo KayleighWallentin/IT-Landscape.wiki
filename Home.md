@@ -1,8 +1,10 @@
 # Docker
-Op deze wiki pagina zal er duidelijke beschrijving 
+Op deze wiki pagina zal er een duidelijke beschrijving worden gegeven over wat Docker precies is en hoe men het gebruikt.
+
+Er zal wat dieper worden ingegaan op hoe men Docker kan installeren, de basiscommando's die men kan gebruiken en meer.
 
 ##  Inleiding tot Docker
-//Korte uitleg over wat Docker is en waarom het wordt gebruikt.
+//Docker is een opensourse 
 
 ### Belangrijkste concepten
 //Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
