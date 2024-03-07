@@ -4,7 +4,7 @@ Op deze wiki pagina zal er een duidelijke beschrijving worden gegeven over wat D
 Er zal wat dieper worden ingegaan op hoe men Docker kan installeren, de basiscommando's die men kan gebruiken en meer.
 
 ##  Inleiding tot Docker
-//Docker is een soort software waarop men applicatues kan ontwikkelen.
+Docker is een soort software waarop men applicatues kan ontwikkelen.
 
 ### Belangrijkste concepten
 //Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
