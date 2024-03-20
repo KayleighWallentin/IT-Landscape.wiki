@@ -10,11 +10,14 @@ Docker is een soort software waarop men applicatues kan ontwikkelen.
 Er zijn een aantal concepten die belangrijk zijn om te begrijpen vooraleer men met Docker kan beginnen werken. Deze zijn:
 
 ### Image
-Een image is een soort blauwdruk voor het maken van containers. Hierbij worden alle benodigde code, dependencies en tool samengestoken
+Een image is een soort blauwdruk voor het maken van containers. Deze bevat alle benodigde code, dependencies en tool om een applicatie te draaien.
+
 ### Container
-huhgiuhg
+Containers zijn een soort geïsoleerde doos die alles bevat om een applicatie te laten draaien. 
+
 ### Dockerfile
-hgiyguig
+Een dockerfile bevat instructies om een image aan te maken. 
+
 ### Docker Hub
-giugugugui
-//Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
+Docker Hub is een cloudgebaseerd platform waar men images kan vinden en delen.
+
