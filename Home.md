@@ -6,12 +6,15 @@ Er zal wat dieper worden ingegaan op hoe men Docker kan installeren, de basiscom
 ##  Inleiding tot Docker
 Docker is een soort software waarop men applicatues kan ontwikkelen.
 
-### Belangrijkste concepten
-Er zijn verschillende concepten die belangrijk zijn om te begrijpen als men met docker wilt werken. Deze zijn:
+## Belangrijkste concepten
+Er zijn een aantal concepten die belangrijk zijn om te begrijpen vooraleer men met Docker kan beginnen werken. Deze zijn:
 
-* Containers
-
-* Images
-* Dockerfile
-* Docker Hub
+### Image
+Een image is een soort blauwdruk voor het maken van containers. Hierbij worden alle benodigde code, dependencies en tool samengestoken
+### Container
+huhgiuhg
+### Dockerfile
+hgiyguig
+### Docker Hub
+giugugugui
 //Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
