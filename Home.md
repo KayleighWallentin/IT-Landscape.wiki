@@ -17,6 +17,7 @@ Containers zijn een soort lichtgewicht, geïsoleerde doos die alles bevatten om 
 
 ### Dockerfile
 Een dockerfile bevat instructies om een Docker-image aan te maken. Het gebruik van zo'n dockerfile maakt het gemakkelijk om uw applicaties in een consistente en geautomatiseerde manier te verpakken, zodat het overal kan worden uitgevoerd.
+> [Klik hier voor meer informatie over het gebruik van dockerfiles.](https://github.com/KayleighWallentin/IT-Landscape/wiki/4.-Dockerfile-&-Docker-Compose)
 
 ### Docker Hub
 Docker Hub is een cloudgebaseerd platform waar men images kan vinden en delen. Het geeft ontwikkelaars snel en gemakkelijke toegang tot vooraf gebouwde images voor software, tools en frameworks.
