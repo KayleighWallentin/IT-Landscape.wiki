@@ -1,1 +1,1 @@
-Welcome to the IT-Landscape wiki!
+Op deze wiki pagina kunt u documentatie vinden over verschillende onderwerpen, zoals Docker, CMS, MongoDb en CI/CD. 
