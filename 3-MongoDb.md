@@ -1,1 +1,4 @@
 # MongoDb
+//Opzetten
+
+//Beheren
