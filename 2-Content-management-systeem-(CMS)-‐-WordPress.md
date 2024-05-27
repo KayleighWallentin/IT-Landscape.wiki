@@ -1,5 +1,5 @@
 # WordPress
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/WordPress_blue_logo.svg/1280px-WordPress_blue_logo.svg.png" width=25% height=25% align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/WordPress_blue_logo.svg/1280px-WordPress_blue_logo.svg.png" width=30% height=30% align="right">
 
 WordPress is een open-source CMS. Dit betekent dat de broncode beschikbaar is voor iedereen. Dit CMS is zeer gebruiksvriendelijk en flexibel om te gebruiken. Het heeft een brede selectie aan thema's en plugins, een grote gemeenschap en kan voor verschillende soorten websites gebruikt worden. Doordat het zo gebruiksvriendelijk is, is WordPress zeer goed voor beginners, maar het kan ook zeker gebruikt worden door ontwikkelaars met meer ervaring.
 
