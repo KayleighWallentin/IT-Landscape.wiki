@@ -1,4 +1,6 @@
 # Docker
+<img src="https://blog.codewithdan.com/wp-content/uploads/2023/06/Docker-Logo.png" width=50% height=50%>
+
 Op deze wiki pagina zal er een duidelijke beschrijving worden gegeven over wat Docker precies is en hoe men het gebruikt.
 
 Er zal wat dieper worden ingegaan op hoe men Docker kan installeren, de basiscommando's die men kan gebruiken en meer.
