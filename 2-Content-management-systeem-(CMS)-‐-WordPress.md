@@ -1,9 +1,7 @@
 # WordPress
-//Korte uitleg over welk CMS je gekozen hebt, en waarom.
+Mijn gekozen CMS is WordPress. WordPress is een open-source CMS. Dit betekent dat de broncode beschikbaar is voor iedereen. Dit CMS is zeer gebruiksvriendelijk en flexibel om te gebruiken. Het heeft een brede selectie aan thema's en plugins, een grote gemeenschap en kan voor verschillende soorten websites gebruikt worden. Doordat het zo gebruiksvriendelijk is, is WordPress zeer goed voor beginners, maar het kan ook zeker gebruikt worden door ontwikkelaars met meer ervaring.
 
-Mijn gekozen CMS is WordPress. WordPress is een open-sourse CMS. Dit betekend dat de broncode beschikbaar is voor iedereen. Deze CMS is zeer gebruiksvriendelijk en flexibel om te gebruiken. Het heeft een breedde selectie aan thema's en plugins, een grote gemeenschap en kan voor verschillende soorten websites gebruikt worden. Door dat het de gebruiksvriendelijkheid is WordPress zeer goed voor beginners, maar het kan ook zeker gebruikt worden door ontwikkelaars met meer ervaring.
-
-Ik heb deze CMS gekozen omdat het 
+Aangezien WordPress een populair CMS is en doordat het beginnersvriendelijk is, werd ik hier direct door aangetrokken. Ook had ik interesse in de designmogelijkheden die WordPress toelaat. Tijdens de interviews met professionals in semester 1 heb ik met iemand gesproken die voornamelijk met WordPress werkte. Dit is nog een reden dat ik deze keuze heb gemaakt.
 
 //Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 
