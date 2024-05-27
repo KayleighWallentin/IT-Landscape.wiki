@@ -1,11 +1,11 @@
 # Docker
-<img src="https://blog.codewithdan.com/wp-content/uploads/2023/06/Docker-Logo.png" width=50% height=50%>
-
 Op deze wiki pagina zal er een duidelijke beschrijving worden gegeven over wat Docker precies is en hoe men het gebruikt.
 
 Er zal wat dieper worden ingegaan op hoe men Docker kan installeren, de basiscommando's die men kan gebruiken en meer.
 
 ##  Inleiding tot Docker
+<img src="https://blog.codewithdan.com/wp-content/uploads/2023/06/Docker-Logo.png" width=25% height=25%>
+
 Docker is een soort software waarop men applicaties kan ontwikkelen en delen. Het maakt gebruik van containertechnologie om applicaties te isoleren van het hostbesturingssysteem en een constante werkomgeving  te bieden, ongeacht waar ze worden uitgevoerd.
 
 ## Belangrijkste concepten
