@@ -10,7 +10,7 @@ Het doel van CI is om voor snelle oplevering van nieuwe functionaliteiten en upd
 
 ### Continuous Delivery/Deployment (CD)
 <img src="https://wac-cdn.atlassian.com/dam/jcr:b2a6d1a7-1a60-4c77-aa30-f3eb675d6ad6/ci%20cd%20asset%20updates%20.007.png?cdnVersion=1775
-" width=30% height=30% align="right">
+" width=35% height=35% align="right">
 
 
 //https://github.com/KayleighWallentin/IT-Landscape/assets/160498095/1bb35446-b94f-499d-8091-5d574ca4ea06
