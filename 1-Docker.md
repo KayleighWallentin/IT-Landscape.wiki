@@ -13,7 +13,7 @@ Na Docker 1.0 introduceerde Docker, Inc. diverse tools zoals Docker Hub, Docker 
 Docker Desktop werd geïntroduceerd om ontwikkelaars te helpen Docker op hun lokale machines te gebruiken, wat DevOps-werkstromen vereenvoudigde. Ondanks de populariteit kreeg Docker te maken met concurrentie en verkocht in 2019 zijn enterprise business aan Mirantis om zich te focussen op open-source en ontwikkelaarstools. Docker blijft een cruciaal onderdeel van moderne DevOps-praktijken en cloud-native applicaties.
 
 ## Belangrijkste concepten
-Er zijn een aantal concepten die belangrijk zijn om te begrijpen vooraleer men met Docker kan beginnen werken. Deze zijn:
+Er zijn een aantal concepten die belangrijk zijn om te begrijpen vooraleer men met Docker kan beginnen werken. Hieronder een beknopte oplijsting van een aantal van deze concepten.
 
 ### Image
 Een image is een soort blauwdruk voor het maken van containers. Deze bevat alle benodigde code, dependencies en tool om een applicatie te draaien.
