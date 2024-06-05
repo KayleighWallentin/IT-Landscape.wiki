@@ -5,7 +5,7 @@ CI/CD staat voor Continuous Integration en Continuous Deployment of Continuous D
 
 ### Continuous Integration (CI)
 <img src="https://www.pagerduty.com/wp-content/uploads/2020/01/continuous-integration-2.png" width=30% height=30% align="right">
-Bij CI wordt er regelmatig code gepushed. Na elke push worden er geautomatiseerde testen uitgevoerd om na te gaan of de nieuwe code wel correct werkt en dat de al bestaande functionaliteiten nog werken.Als de test slagen, wordt de code gereleased. <br><br>
+Bij CI wordt er regelmatig code gepushed. Na elke push worden er geautomatiseerde testen uitgevoerd om na te gaan of de nieuwe code wel correct werkt en dat de al bestaande functionaliteiten nog werken. Als de tests slagen, wordt de code gereleased. <br><br>
 Het doel van CI is om voor snelle oplevering van nieuwe functionaliteiten en updates te zorgen, het verbeteren van teamwerk, het snel opsporen van problemen en deze snel kunnen oplossen.
 
 ### Continuous Delivery/Deployment (CD)
