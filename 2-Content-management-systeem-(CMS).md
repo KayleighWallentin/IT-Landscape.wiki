@@ -5,10 +5,29 @@ WordPress is een open-source CMS. Dit betekent dat de broncode beschikbaar is vo
 
 Aangezien WordPress een populair CMS is en doordat het beginnersvriendelijk is, werd ik hier direct door aangetrokken. Ook had ik interesse in de designmogelijkheden die WordPress aanbiedt. Tijdens de interviews met professionals in semester 1 heb ik met iemand gesproken die voornamelijk met WordPress werkte. Dit is nog een reden dat ik deze keuze heb gemaakt. <br>
 
-## Vergelijking van WordPress met Drupal
-<img src="https://drupal.anyforsoft.com/sites/default/files/inline-images/wordpress-vs-drupal-comparison-chart.png" width=20% height=20%>
+## Visuele vergelijking van WordPress met Drupal
+<img src="https://drupal.anyforsoft.com/sites/default/files/inline-images/wordpress-vs-drupal-comparison-chart.png" width=30% height=30%>
 
 ## Belangrijkste concepten
-//Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+### Programmeertaal
+WordPress is geschreven in PHP.
+
+### Editors
+* Klassieke Editor (Classic Editor)
+* Gutenberg Editor (Block Editor)
+* Full Site Editing (FSE)
+* Page Builders
+  * Elementor
+  * Beaver Builder
+  * Divi
+* Markdown Editors
+
+### Websites die WordPress gebruiken
+* The New Yorker <br>
+De website van dit gerenommeerde tijdschrift maakt gebruik van WordPress om zijn uitgebreide collectie artikelen, cartoons, en multimedia-inhoud te beheren. De flexibele contentmanagementmogelijkheden van WordPress maken het een uitstekende keuze voor een publicatie met een grote hoeveelheid content.
+
+* The Walt Disney Company <br>
+Disney maakt gebruik van WordPress voor verschillende van hun websites. De gebruiksvriendelijke interface en krachtige functies van WordPress maken het een aantrekkelijke optie voor een wereldwijd entertainmentbedrijf zoals Disney.
+
 
 
