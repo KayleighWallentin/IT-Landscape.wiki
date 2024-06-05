@@ -32,35 +32,39 @@ MongoDb onstersteunt diverse programmeertalen. Hieronder vindt u een lijst van e
 
 * JavaScript / Node.js
   * Officiële Driver: [MongoDB Node.js Driver](https://www.npmjs.com/package/mongodb)
-  * ODM: [Mongoose](https://www.npmjs.com/package/mongoose)
+  * ODM*: [Mongoose](https://www.npmjs.com/package/mongoose)
 
 * Python
   * Officiële Driver: [PyMongo](https://pymongo.readthedocs.io/en/stable/)
-  * ORM: [MongoEngine](https://mongoengine.org/), [Motor](https://motor.readthedocs.io/) (asynchrone driver)
+  * ORM**: [Motor](https://motor.readthedocs.io/) (asynchrone driver)
 
 * Java
-  * Officiële Driver: MongoDB Java Driver
-  * ORM: [Morphia](https://morphia.dev/)
+  * Officiële Driver: [MongoDB Java Driver](https://www.mongodb.com/docs/drivers/java-drivers/)
+  * ORM**: [Morphia](https://morphia.dev/)
 
 * C# / .NET
   * Officiële Driver: [MongoDB .NET Driver](https://www.mongodb.com/docs/drivers/csharp/)
-  * ORM: [MongoDB.Entities](https://mongoentities.com/), [MongoFramework](https://github.com/TurnerSoftware/MongoFramework)
+  * ORM**: [MongoFramework](https://github.com/TurnerSoftware/MongoFramework)
 
 * Go 
-  * Officiële Driver: MongoDB Go Driver
+  * Officiële Driver: [MongoDB Go Driver](https://www.mongodb.com/docs/drivers/go/current/)
 
 * PHP
   * Officiële Driver: [MongoDB PHP Library](https://www.php.net/manual/en/set.mongodb.php)
-  * ORM: Doctrine MongoDB ODM
+  * ORM**: [Doctrine MongoDB ODM](https://github.com/doctrine/mongodb-odm)
 
 * Ruby 
   * Officiële Driver: [MongoDB Ruby Driver](https://www.mongodb.com/docs/drivers/ruby/)
-  * ODM: [Mongoid](https://docs.mongodb.com/mongoid/current/)
+  * ODM*: [Mongoid](https://docs.mongodb.com/mongoid/current/)
 
 * C++ 
   * Officiële Driver: [MongoDB C++ Driver (mongocxx)](https://mongocxx.org/)
 
 * Swift 
   * Community Driver: [MongoSwift](https://github.com/mongodb/mongo-swift-driver)
+
+> *ODM: Object Document Mapper: een tool waarmee men kan communiceren met de MongoDB-database met behulp van JavaScript-objecten.
+>
+> **ORM: Object Relational Mapping: een methode om objecten in de database losjes te koppelen aan een gegevensopslag.
 
 ## Waarvoor wordt het gebruikt
