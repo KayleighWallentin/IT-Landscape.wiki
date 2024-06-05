@@ -1,4 +1,2 @@
 # MongoDb
-//Opzetten
-
-//Beheren
+## Inleiding
