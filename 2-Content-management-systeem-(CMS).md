@@ -5,7 +5,7 @@ WordPress is een open-source CMS. Dit betekent dat de broncode beschikbaar is vo
 
 Aangezien WordPress een populair CMS is en doordat het beginnersvriendelijk is, werd ik hier direct door aangetrokken. Ook had ik interesse in de designmogelijkheden die WordPress aanbiedt. Tijdens de interviews met professionals in semester 1 heb ik met iemand gesproken die voornamelijk met WordPress werkte. Dit is nog een reden dat ik deze keuze heb gemaakt. <br>
 
-<img src="https://drupal.anyforsoft.com/sites/default/files/inline-images/wordpress-vs-drupal-comparison-chart.png" width=30% height=30%>
+<img src="https://drupal.anyforsoft.com/sites/default/files/inline-images/wordpress-vs-drupal-comparison-chart.png" width=20% height=20%>
 
 ## Belangrijkste concepten
 //Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
