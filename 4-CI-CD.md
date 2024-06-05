@@ -9,12 +9,11 @@ Bij CI wordt er regelmatig code gepushed. Na elke push worden er geautomatiseerd
 Het doel van CI is om voor snelle oplevering van nieuwe functionaliteiten en updates te zorgen, het verbeteren van teamwerk, het snel opsporen van problemen en deze snel kunnen oplossen.
 
 ### Continuous Delivery/Deployment (CD)
-<img src="https://insights.daffodilsw.com/hs-fs/hubfs/Archna/Continuous%20delivery%20vs%20deployment.jpg?width=1121&name=Continuous%20delivery%20vs%20deployment.jpg
-" width=35% height=35% align="right">
 * Continuous Delivery
 Bij CD zal de code automatisch worden geïmplementeerd naar de productieomgeving. Met deze methode wordt elke wijziging die door het CI-proces is gegaan, direct beschikbaar gemaakt voor de gebruiker. Dit wordt handmatig goedgekeurd Hierdoor zullen updates en nieuwe functies snel worden geleverd naar de eindgebruiker. 
 
 Het nadeel hiervan is dat er veel problemen kunnen doorkomen die dan gecorrigeerd moeten worden bij de volgende commit.
-
+<img src="https://insights.daffodilsw.com/hs-fs/hubfs/Archna/Continuous%20delivery%20vs%20deployment.jpg?width=1121&name=Continuous%20delivery%20vs%20deployment.jpg
+" width=35% height=35% align="right">
 * Continuous Deployment
 
