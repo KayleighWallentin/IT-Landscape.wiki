@@ -73,3 +73,8 @@ MongoDb onstersteunt diverse programmeertalen. Hieronder vindt u een lijst van e
 > **ORM: Object Relational Mapping: een methode om objecten in de database losjes te koppelen aan een gegevensopslag.
 
 ## Waarvoor wordt het gebruikt
+* Content Management Systemen (CMS)
+* E-commerce Platforms
+* Real-time Analytics
+* Internet of Things (IoT)
+* ...
