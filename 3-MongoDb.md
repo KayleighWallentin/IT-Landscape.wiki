@@ -1,11 +1,11 @@
 # MongoDb
 ## Inleiding
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/2560px-MongoDB_Logo.svg.png" width=35% height=35% align="right">
-MongoDB is een NoSQL*- en documentgeoriënteerde database. In plaats van gegevens op te slaan in tabellen met rijen en kolommen zoals bij SQL-databases, wordt elk record in een MongoDB-database opgeslagen als een document, beschreven in BSON, een binaire representatie van JSON-gegevens. Applicaties kunnen deze informatie vervolgens in JSON-formaat ophalen.
+MongoDb is een NoSQL*- en documentgeoriënteerde database. In plaats van gegevens op te slaan in tabellen met rijen en kolommen zoals bij SQL-databases, wordt elk record in een MongoDB-database opgeslagen als een document, beschreven in BSON, een binaire representatie van de gegevens. Applicaties kunnen deze informatie vervolgens in JSON-formaat ophalen.<br><br>
 
 Documentdatabases zijn zeer flexibel, waardoor variaties in de structuur van documenten mogelijk zijn en onvolledige documenten kunnen worden opgeslagen. Binnen één document kunnen andere documenten worden ingesloten. Velden in een document spelen de rol van kolommen in een SQL-database, en net als kolommen kunnen ze worden geïndexeerd om de zoekprestaties te verbeteren.
 
-MongoDB is een logische keuze voor ontwikkelaars, omdat ze niet hoeven na te denken over het normaliseren van gegevens. Het kan ook grote hoeveelheden gegevens aan en kan zowel verticaal als horizontaal schalen om grote databelastingen te verwerken.
+MongoDb is een logische keuze voor ontwikkelaars, omdat ze niet hoeven na te denken over het normaliseren van gegevens. Het kan ook grote hoeveelheden gegevens aan en kan zowel verticaal als horizontaal schalen om grote databelastingen te verwerken.
 
 > *NoSQL: niet alleen SQL
 
