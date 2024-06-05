@@ -9,6 +9,6 @@ CI/CD staat voor Continuous Integration en Continuous Deployment of Continuous D
 Bij CI worden er regelmatige code pushes gedaan. Na elke push worden er geautomatiseerde testen uitgevoerd om na te gaan of de nieuwe code wel correct werkt en dat de al bestaande functionaliteiten nog werken. het doel van CI is om voor snelle oplevering van nieuwe functionaliteiten en updates te zorgen, het verbeteren van teamwerk, het snel opsporen van problemen en deze snel kunnen oplossen.
 
 ### Continuous Delivery/Deployment (CD)
-<img src="https://www.altexsoft.com/media/2017/08/agile-1024x699.png" width=20% height=20% align="right">
+<img src="https://www.altexsoft.com/media/2017/08/agile-1024x699.png" width=30% height=30% align="right">
 
 
