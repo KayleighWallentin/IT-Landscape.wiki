@@ -2,7 +2,7 @@
 ## Inleiding
 //Wat is MongoDb
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/2560px-MongoDB_Logo.svg.png" width=50% height=50% align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/2560px-MongoDB_Logo.svg.png" width=35% height=35% align="right">
 MongoDb is een NoSQL(niet alleen SQL)- en documentatiegeoriënteerde database. Dit betekent dat het gegevens opslaat in JSON-achtige documenten in plaats van tabellen met een strict gestructureerd schema zoals bij relationele databases. Deze documenten bestaan uit key-value pairs, de basiseenheden voor gegevns in MongoDb en verzamelinge
 
 ### Voorbeeld van MongoDb document
