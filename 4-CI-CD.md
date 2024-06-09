@@ -13,7 +13,7 @@ Het doel van CI is om voor snelle oplevering van nieuwe functionaliteiten en upd
 " width=35% height=35% align="right">
 * Continuous Delivery <br>
 Bij continouos delivery wordt elke wijziging die door het CI-process is gegaan, handmatig gereleased naar productie. Dit betekent dat software altijd in een implementeerbare staat is en dus op elk moment kan worden vrijgesteld naar de gebruikers.
-Voordelen hiervan zijn dat er snelle releases zijn, de kwaliteit van de releases is hoger en de flexibiliteit dat het bied.
+Voordelen hiervan zijn dat er snelle releases zijn, de kwaliteit van de releases is hoger en het bied flexibiliteit.
 
 * Continuous Deployment <br>
-Continuous deployment is vergelijkbaar met continuous delivery, alleen wordt de code automatisch gereleased naar de gebruiker. Voordelen hiervan zijn dat alles volledig geautomatiseerd is, je snelle feedback krijg en het heeft hoge betrouwbaarheid.
+Continuous deployment is vergelijkbaar met continuous delivery, alleen wordt de code automatisch gereleased naar de gebruiker. Voordelen hiervan zijn dat alles volledig geautomatiseerd is, je snelle feedback krijgt en het heeft hoge betrouwbaarheid.
